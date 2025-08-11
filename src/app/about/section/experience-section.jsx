@@ -22,8 +22,8 @@ const experiences = [
     technologies:
       "Next.js 15, React 19, Tailwind CSS, Radix UI, Payload CMS, MongoDB, Stripe Connect, React Query, TRPC, Zod, Zustand, JWT, Vercel, Render.",
     github: {
-      url: "https://github.com/letiendat1209/SProject_ShoeVibe",
-      label: "SProject_ShoeVibe",
+      url: "https://github.com/letiendat1209/multitenant-ecommerce",
+      label: "multitenant-ecommerce",
     },
   },
   {

@@ -16,7 +16,7 @@ export default function ProjectPage() {
   const filteredRepos = repos.filter((repo) =>
     repo.name.toLowerCase().includes(query.toLowerCase())
   );
-  
+
   const sortedRepos = filteredRepos.sort((a, b) => {
     return new Date(b.created_at) - new Date(a.created_at);
   });
@@ -31,14 +31,15 @@ export default function ProjectPage() {
           y: 0,
           transition: { duration: 0.8, ease: "easeOut" },
         },
-      }}>
+      }}
+    >
       <header>
         <h1>Dự Án</h1>
       </header>
 
       <article>
         <p className="mb-[1.7em]">
-          Những dự án lập trình cá nhân/pet projects của tớ từ Github. .
+          Những dự án lập trình cá nhân/pet projects của tớ từ Github.
         </p>
 
         <hr className="hrlight" />
