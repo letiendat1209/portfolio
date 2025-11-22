@@ -70,6 +70,7 @@ const NavIcon = ({
         <div className="icon2">
           <span className={`Icon ${isLoading ? "loading" : ""}`}>
             <Icon />
+            
             <span className="tooltip cc">{label}</span>
           </span>
         </div>

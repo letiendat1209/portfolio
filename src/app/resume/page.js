@@ -15,7 +15,7 @@ export default function ResumePage() {
           />
         </div>
         <a
-          href="/LeTienDatResume.pdf"
+          href="https://www.topcv.vn/xem-cv/AV8AAwACW1daAQEAWwBWBlFQXgVVUAABDFBRCQc75b"
           download="letiendat-resume"
           className="font-semibold text-blue-600"
         >

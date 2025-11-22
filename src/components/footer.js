@@ -6,7 +6,7 @@ export default function Footer() {
     <footer>
       <div className="flex">
         <div className="flex">
-          <Link href="/resume">
+          <Link href="https://www.topcv.vn/xem-cv/AV8AAwACW1daAQEAWwBWBlFQXgVVUAABDFBRCQc75b" target="_blank">
             <button className="c-btn keyboard">Resume</button>
           </Link>
         </div>
