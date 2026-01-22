@@ -62,12 +62,11 @@ export default function AboutPage() {
         >
           <p>
             Xin chào, tớ là Lê Tiến Đạt (bot), sinh viên chuyên ngành Kỹ thuật
-            phần mềm tại Đại học Nguyễn Tất Thành. Hiện tại tớ đang là sinh viên
-            năm cuối và đang cố gắng trở thành Frontend Developer. Tương lai tớ
-            muốn trở thành 1 Fullstack Developer và thực hiện thêm nhiều ước mơ
-            phía trước. Đây là portfolio và cũng là dự án đầu tiên sử dụng
-            NextJS của tớ XD, tớ thích những công nghệ mới và luôn tìm tòi để áp
-            dụng.
+            phần mềm tại Đại học Nguyễn Tất Thành. Hiện tại đang cố gắng trở
+            thành Frontend Developer. Tương lai tớ muốn trở thành 1 Fullstack
+            Developer và thực hiện thêm nhiều ước mơ phía trước. Đây là
+            portfolio và cũng là dự án đầu tiên sử dụng NextJS của tớ XD, tớ
+            thích những công nghệ mới và luôn tìm tòi để áp dụng.
           </p>
           <br />
           <blockquote className="about-quote">

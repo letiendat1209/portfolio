@@ -4,45 +4,48 @@ import { motion } from "framer-motion";
 
 const experiences = [
   {
-    date: "21/05/2024 - 30/07/2024",
-    title: "Multitenant Ecommerce",
-    position: "Fullstack",
+    date: "2024",
+    title: "Personal Blog Platform",
+    position: "Frontend / Fullstack",
     description: [
-      "• <strong>Kiến trúc đa người thuê:</strong> Mỗi người bán sở hữu không gian riêng biệt, không ảnh hưởng lẫn nhau.",
-      "• <strong>Tính phí nền tảng tự động từ doanh thu người bán.</strong>",
-      "• <strong>Hệ thống đánh giá sản phẩm & phản hồi người dùng</strong>",
-      "• <strong>Thư viện đơn hàng cho người dùng theo dõi lịch sử mua hàng</strong>",
-      "• <strong>Hệ thống phân quyền (RBAC):</strong> Phân biệt quyền truy cập giữa admin, merchant, customer",
-      "• <strong>Admin dashboard:</strong> Quản lý toàn hệ thống, người dùng, báo cáo",
-      "• <strong>Merchant dashboard: Người bán quản lý sản phẩm, đơn hàng, doanh thu.",
-      "• <strong>Payload CMS:</strong> Dùng để tạo backend RESTful API, schema linh hoạt, hỗ trợ upload file.",
-      "• <strong>Lọc theo danh mục, sản phẩm, gắn tag.</strong>",
-      "• <strong>Chức năng tìm kiếm nâng cao</strong>",
+      "• <strong>Hệ thống blog cá nhân:</strong> Tạo, chỉnh sửa, publish và archive bài viết.",
+      "• <strong>Quy trình CMS:</strong> Draft → Published → Archived.",
+      "• <strong>Phân quyền người dùng:</strong> Admin / User cho quản lý nội dung.",
+      "• <strong>Tối ưu SEO:</strong> Metadata động, URL thân thiện.",
+      "• <strong>UI/UX hiện đại:</strong> Responsive, dark mode, animation nhẹ.",
+      "• <strong>Tối ưu hiệu năng:</strong> App Router, Server Components.",
     ],
     technologies:
-      "Next.js 15, React 19, Tailwind CSS, Radix UI, Payload CMS, MongoDB, Stripe Connect, React Query, TRPC, Zod, Zustand, JWT, Vercel, Render.",
+      "Next.js 15, React 19, Tailwind CSS, Prisma, PostgreSQL, Zod, Zustand, JWT, Vercel, Render.",
+    github: {
+      url: "https://github.com/letiendat1209/blog",
+      label: "blog",
+    },
+    demo: "https://owl-blog-fe.onrender.com/",
+  },
+  {
+    date: "21/05/2024 - 30/07/2024",
+    title: "Multitenant Ecommerce Platform",
+    position: "Fullstack Developer",
+    description: [
+      "• <strong>Kiến trúc đa người thuê (Multi-tenant):</strong> Mỗi merchant có workspace riêng, dữ liệu tách biệt.",
+      "• <strong>Tự động tính phí nền tảng:</strong> Khấu trừ phần trăm doanh thu qua Stripe Connect.",
+      "• <strong>Hệ thống phân quyền (RBAC):</strong> Admin, Merchant, Customer.",
+      "• <strong>Admin Dashboard:</strong> Quản lý người dùng, merchant, báo cáo.",
+      "• <strong>Merchant Dashboard:</strong> Quản lý sản phẩm, đơn hàng, doanh thu.",
+      "• <strong>Đánh giá & phản hồi sản phẩm.</strong>",
+      "• <strong>Lịch sử đơn hàng:</strong> Theo dõi trạng thái mua hàng.",
+      "• <strong>Tìm kiếm & lọc nâng cao:</strong> theo danh mục, tag, keyword.",
+    ],
+    technologies:
+      "Next.js 15, React 19, Tailwind CSS, Radix UI, Payload CMS, MongoDB, Stripe Connect, React Query, tRPC, Zod, Zustand, JWT, Vercel, Render.",
     github: {
       url: "https://github.com/letiendat1209/multitenant-ecommerce",
       label: "multitenant-ecommerce",
     },
   },
-  {
-    date: "06/06/2024 - 19/11/2024",
-    title: "BOT Movie Website",
-    position: "Fullstack",
-    description: [
-      "Phát triển nền tảng xem phim trực tuyến và quản lý phim toàn diện bằng ReactJS, Node.js, và MySQL. Chịu trách nhiệm phát triển fullstack và bảo trì hệ thống.",
-      "<strong>Frontend</strong>: Tạo giao diện người dùng (UI) đáp ứng bằng ReactJS và SCSS, bao gồm hiển thị sản phẩm, tìm kiếm, giỏ hàng, và thanh toán. Sử dụng React Router để điều hướng và Redux để quản lý trạng thái. Tích hợp RESTful API để quản lý dữ liệu sản phẩm, người dùng, và đơn hàng.",
-      "<strong>Backend</strong>: Phát triển RESTful API với Node.js và Express, xử lý các dịch vụ liên quan đến sản phẩm, đơn hàng, và người dùng. Quản lý thiết kế cơ sở dữ liệu MySQL. Triển khai JWT cho xác thực và bcrypt cho bảo mật mật khẩu.",
-    ],
-    technologies:
-      "ReactJS, Node.js, Express, MySQL, JWT, Redux, Axios, SCSS. Code Review GPT",
-    github: {
-      url: "https://github.com/letiendat1209/bot-movie",
-      label: "bot-movie",
-    },
-  },
 ];
+
 
 export const ExperienceSection = () => {
   return (
@@ -111,6 +114,21 @@ export const ExperienceSection = () => {
                         >
                           {" "}
                           {exp.github.url}
+                        </a>
+                      </span>
+                    </div>
+
+                    <div className="mt-1">
+                      <b className="font-medium dark:text-neutral-300">Demo:</b>
+                      <span className="font-light text-neutral-600 dark:text-neutral-400">
+                        <a
+                          href={exp.demo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="underline hover:text-blue-600"
+                        >
+                          {" "}
+                          {exp.demo}
                         </a>
                       </span>
                     </div>
