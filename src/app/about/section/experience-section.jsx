@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 const experiences = [
   {
-    date: "2024",
+    date: "2025",
     title: "Personal Blog Platform",
     position: "Frontend / Fullstack",
     description: [
